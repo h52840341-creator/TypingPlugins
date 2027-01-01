@@ -1,0 +1,29 @@
+from base_plugin import BasePlugin
+from ui.settings import Header, Switch
+
+__id__ = "typing"
+__name__ = "Typing by @taylzo"
+__description__ = "Human-like typing simulator"
+__author__ = "@taylzo"
+__version__ = "1.0.0"
+__category__ = "tools"
+__icon__ = "exteraPlugins/1"
+__app_version__ = ">=12.5.1"
+__sdk_version__ = ">=1.4.6.4"
+
+
+class TypingPlugin(BasePlugin):
+
+    def on_plugin_load(self):
+        self.logger.info("Typing loaded")
+
+    def create_settings(self):
+        return [
+            Header(text="Typing by @taylzo"),
+            Switch(
+                key="enabled",
+                text="Enable AutoTyping",
+                default=True
+            ),
+        ]
+
