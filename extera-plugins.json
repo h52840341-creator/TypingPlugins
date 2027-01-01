@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": "Typing by @taylzo",
+  "description": "Typing simulator plugin",
+  "plugins": [
+    {
+      "id": "typing",
+      "name": "Typing by @taylzo",
+      "version": "1.0.0",
+      "author": "@taylzo",
+      "category": "tools",
+      "sdk_version": ">=1.4.6.4",
+      "file": "plugins/typing.plugin",
+      "sha256": "ef4aac7d8aeb1ae3d31da1e782976e88fe1cf973eb39b7d3d4970f7d28af42c6",
+      "size": 678
+    }
+  ]
+}
